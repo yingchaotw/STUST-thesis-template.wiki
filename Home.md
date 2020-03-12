@@ -80,7 +80,7 @@ Latex Workshop Plugin 版本
 - [ ] 13. 附錄及符號(公式)彙編（視需要）
 - [X] 14. 作者簡介（視需要）
 
-未勾選部分的第二項及第五項為論文提交時，學校才會提供文檔，屆時再自行匯入論文中合併。
+未勾選部分的第二項及第五項為論文提交時，[學校才會提供文檔](https://aura.stust.edu.tw/DegreeApp/PagesStudent/RptScoringSheet.aspx)，屆時再自行匯入論文中合併。
 
 [南臺科大教務處論文範例][1]
 
