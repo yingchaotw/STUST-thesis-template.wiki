@@ -47,6 +47,10 @@ Compiled with libpng version 1.6.36; using 1.6.36
 Compiled with poppler version 0.68.0
 Compiled with fontconfig version 2.11.0; using 2.13.1
 ```
+biber 版本
+```
+biber version: 2.12
+```
 Visual Studio Code 
 ```
 版本: 1.43.0 (user setup)
