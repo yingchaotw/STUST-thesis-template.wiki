@@ -5,13 +5,7 @@
 - 南臺科技大學 (南台科技大學)
 - Southern Taiwan University of Science of Technology
 
-[Latex 環境建置](https://hackmd.io/@YingChao/LaTeX_Setup)
-
-## 前言
-<span style="background-color: #FFFF99">目前只有在 `linux` 系統下撰寫。</span>
-
-如果您發現這個板型有問題，請提交 Issus，也非常歡迎您提交 PR 協助修正問題。
-若有期望加入其他功能改善論文撰寫環境，也歡迎提交 Issus 許願！ 
+[Latex 筆記 - Hackmd](https://hackmd.io/@YingChao/LaTeX/)
 
 ### 工具
 - Visual Studio Code
@@ -66,26 +60,6 @@ Latex Workshop Plugin 版本
 ```
 [8.7.2] - 2020-02-12
 ```
-## 說明
-依照[南臺科技大學學位論文格式規範](https://academic.stust.edu.tw/tc/node/DegreeExam)之內容，
-論文裝訂之內容及順序應依下列順序辦理：
-- [X] 1. 封面
-- [ ] 2. 博碩士論文延後公開申請書（視需要）
-- [X] 3. 空白頁（封面與書名頁間加一空白頁）
-- [X] 4. 書名頁
-- [ ] 5. 論文口試委員審定書
-- [X] 6. 摘要（中文及英文)
-- [X] 7. 誌謝（視需要）
-- [X] 8. 目次
-- [X] 9. 表目錄
-- [X] 10. 圖目錄
-- [X] 11. 論文主體
-- [X] 12. 參考文獻
-- [ ] 13. 附錄及符號(公式)彙編（視需要）
-- [X] 14. 作者簡介（視需要）
-
-未勾選部分的第二項及第五項為論文提交時，[學校才會提供文檔](https://aura.stust.edu.tw/DegreeApp/PagesStudent/RptScoringSheet.aspx)，屆時再自行匯入論文中合併。
-
 [南臺科大教務處論文範例][1]
 
 [![](https://github.com/yingchao-chen/STUST-thesis-template/blob/master/Figures/Logos/stustlargelogo.png "研究生學位考試專區")](https://academic.stust.edu.tw/tc/node/DegreeExam)
