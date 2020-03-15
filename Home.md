@@ -12,7 +12,7 @@
     - [Latex Support](https://marketplace.visualstudio.com/items?itemName=torn4dom4n.latex-support)
     - [Latex Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop)
         - Version 8.7.2 <BR>
-**關於 Latex-Workshop 套件設定 請參見[設定檔](.vscode/settings.json)**
+**關於 Latex-Workshop 套件設定 請參見[設定檔](https://github.com/yingchao-chen/STUST-thesis-template/blob/master/.vscode/settings.json)**
 - 文獻管理 [Zotero](https://www.zotero.org/)
 
 ### 編譯環境
@@ -60,6 +60,32 @@ Latex Workshop Plugin 版本
 ```
 [8.7.2] - 2020-02-12
 ```
+### 服用方式
+如電腦有支援 make 功能可直接 `make all` 編譯 latex 產出論文
+也可直接 `xelatex main.tex` 編譯此樣本
+`windows` 底下編譯參考文獻若有問題，請先確認系統中有無 `biber` 執行檔。
+開啟 cmd (命令提示字元) 輸入 `biber -v` 若無出現版本，則為系統抓不到此編譯器。
+如有問題請提出 **Issus** 將會盡快改善並修正問題
+
+#### 字體
+為能夠在任何環境下邊寫論文，故將此範本中用到的字體都放在 fonts 目錄底下。
+本範本使用[中華民國教育部標準字體字形檔-楷書](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=47)，因為在 windows 內建標楷 (ukai.ttf) 的字體編碼問題編譯之後無法顯示<span style="background-color: #FFFF99"><font color=#00AA00>**〇**</font></span>字形，所以採用中華民國教育部標準字體-楷書。
+
+### 變數宣告
+[config.tex](Configurations/config.tex) <br>
+如有共同指導教授請將變數 `CoAdvisor` 變數設為 **true** 其語法為
+```latex=.
+\CoAdvisortrue  % 有共同指導教授，此行能夠印出共同指導教授資訊
+\CoAdvisorfalse % 沒有共同指導教授，將隱藏共同指導教授資訊
+```
+如完稿請將 `draft` 變數設為
+```latex=.
+\drafttrue     %已完稿
+\draftfalse    %未完稿
+```
+如變數設為**已完稿** 則會印出空白頁，初稿字樣也不會顯示出來。
+
+
 [南臺科大教務處論文範例][1]
 
 [![](https://github.com/yingchao-chen/STUST-thesis-template/blob/master/Figures/Logos/stustlargelogo.png "研究生學位考試專區")](https://academic.stust.edu.tw/tc/node/DegreeExam)
