@@ -1,4 +1,4 @@
-[本樣版範例](https://github.com/yingchao-chen/STUST-thesis-template/blob/master/build/main.pdf)
+[本樣版範例](https://github.com/tw1chao/STUST-thesis-template/blob/master/build/main.pdf)
 
 # 南臺科技大學 Latex 論文版型
 
@@ -12,7 +12,7 @@
     - [Latex Support](https://marketplace.visualstudio.com/items?itemName=torn4dom4n.latex-support)
     - [Latex Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop)
         - Version 8.7.2 <BR>
-**關於 Latex-Workshop 套件設定 請參見[設定檔](https://github.com/yingchao-chen/STUST-thesis-template/blob/master/.vscode/settings.json)**
+**關於 Latex-Workshop 套件設定 請參見[設定檔](https://github.com/tw1chao/STUST-thesis-template/blob/master/.vscode/settings.json)**
 - 文獻管理 [Zotero](https://www.zotero.org/)
 
 ### 編譯環境
@@ -88,6 +88,6 @@ Latex Workshop Plugin 版本
 
 [南臺科大教務處論文範例][1]
 
-[![](https://github.com/yingchao-chen/STUST-thesis-template/blob/master/Figures/Logos/stustlargelogo.png "研究生學位考試專區")](https://academic.stust.edu.tw/tc/node/DegreeExam)
+[![](https://github.com/tw1chao/STUST-thesis-template/blob/master/Figures/Logos/stustlargelogo.png "研究生學位考試專區")](https://academic.stust.edu.tw/tc/node/DegreeExam)
 
 [1]: https://academic.stust.edu.tw/Sysid/academic/files/DegreeExamination/THESIS_example.pdf
